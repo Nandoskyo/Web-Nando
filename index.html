@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nandoskyoo — E-Commerce Baju Tema Alam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">Skyoo</div>
+      <div>
+        <h1>Nandoskyoo</h1>
+        <div class="tag">Baju + Inspirasi Alam</div>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <div class="cart-btn">
+        <button id="openCart" class="btn cart-toggle">Cart 👜</button>
+        <span id="cartCount" class="cart-count" style="display:none">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h2>Rasakan kenyamanan baju bertema alam</h2>
+      <p>Desain alami, bahan nyaman, cocok untuk perjalanan, hangout, dan aktivitas outdoor ringan. Pilih motif puncak, silhouette pohon, atau aksen warna bumi.</p>
+      <a href="#produk" class="btn">Lihat Koleksi</a>
+    </div>
+    <div class="logo-area">
+      <!-- letakkan logo kamu di folder assets/logo.png (opsional). Kalau tidak ada, gambar tidak masalah. -->
+      <img src="assets/logo.png" alt="Logo Nandoskyoo" onerror="this.style.display='none'"/>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="produk">
+      <h2 style="margin-top:0">Koleksi Terbaru</h2>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section id="tentang" style="margin-top:28px">
+      <h3>Tentang Produk Nandoskyoo</h3>
+      <p class="muted" style="max-width:720px">
+        Nandoskyoo dibuat untuk para pecinta alam yang ingin membawa nuansa alam ke gaya sehari-hari. Fokus pada kenyamanan kain, desain ramah lingkungan, dan motif terinspirasi dari puncak gunung dan pepohonan.
+      </p>
+    </section>
+  </main>
+
+  <div id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <h3>Keranjang Belanja</h3>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div style="font-weight:700">Total: <span id="cartTotal">Rp 0</span></div>
+      <button id="checkout" class="btn checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <footer>
+    © <span id="year">2025</span> Nandoskyoo — Desain & Bahan yang Nyaman.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
